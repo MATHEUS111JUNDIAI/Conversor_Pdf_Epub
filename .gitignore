@@ -1,0 +1,22 @@
+# Binários e instaladores
+*.msi
+*.exe
+*.dll
+
+# Diretório de saída dos PDFs divididos
+/pdf_dividido/
+
+# Artefatos do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+.tox/
+.nox/
+.eggs/
+*.egg-info/
+*.egg
